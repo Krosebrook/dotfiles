@@ -16,6 +16,9 @@ if ! git config --global --get-all include.path 2>/dev/null | grep -Fxq "${TARGE
   git config --global --add include.path "${TARGET_HOME}/.gitconfig.shared"
 fi
 
+# The line is written into the shell rc file, so $HOME must stay literal here
+# and expand when that file runs.
+# shellcheck disable=SC2016
 SOURCE_LINE='[ -f "$HOME/.aliases" ] && . "$HOME/.aliases"'
 for rc in "${TARGET_HOME}/.bashrc" "${TARGET_HOME}/.zshrc"; do
   touch "${rc}"
