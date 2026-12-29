@@ -17,4 +17,4 @@ Security fixes apply to the default `main` branch and the latest tagged release,
 
 - Initial acknowledgment: within 3 business days.
 - Triage and remediation plan: within 7 business days for confirmed issues.
-- Coordinated disclosure: please wait until a fix is published before sharing details publicly.
+- Coordinated disclosure: agree on a disclosure date with the reporter and coordinate next steps if no fix is available by then.
