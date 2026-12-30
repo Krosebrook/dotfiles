@@ -1,5 +1,7 @@
 # dotfiles
 
+[![verify-dotfiles](https://github.com/Krosebrook/dotfiles/actions/workflows/ci.yml/badge.svg)](https://github.com/Krosebrook/dotfiles/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-026BD2)](LICENSE)
+
 Non-interactive POSIX bootstrap for [GitHub Codespaces](https://docs.github.com/en/codespaces/setting-your-user-preferences/personalizing-github-codespaces-for-your-account#dotfiles) and Ubuntu/WSL2 containers.
 
 ## What `install.sh` configures
