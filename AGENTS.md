@@ -26,8 +26,8 @@ COUNT="$(grep -Fc '.aliases' "${TMP_HOME}/.bashrc")" && test "${COUNT}" -eq 1
 
 ## Do-Not-Touch Boundaries
 
-- Do **not** overwrite `.github/workflows/ci.yml`.
-- Keep `install.sh` idempotent and non-destructive (never overwrite existing Codespaces GPG commit-signing or credential helper settings in `~/.gitconfig`).
+- Do **not** overwrite `.github/workflows/ci.yml` without explicit instruction.
+- Keep `install.sh` idempotent. It replaces `~/.aliases` and `~/.gitconfig.shared`, which this repo owns. It must never overwrite an existing `~/.editorconfig`, `.bashrc`, `.zshrc` or `~/.gitconfig`, including Codespaces commit-signing and credential helper settings.
 
 ## Security and Cost Baseline
 
